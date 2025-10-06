@@ -1,0 +1,33 @@
+/* style.css */
+
+/* Gaya kustom yang tidak disediakan oleh Bootstrap */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+.card {
+    border: none;
+    border-radius: 1rem;
+}
+
+.card-header {
+    border-radius: 1rem 1rem 0 0 !important;
+}
+
+/* Utility class untuk menyembunyikan elemen (tetap digunakan di JS) */
+.hidden {
+    display: none !important;
+}
+
+/* Gaya khusus untuk hasil cuaca */
+.weather-result #temperature {
+    color: #0d6efd; /* Warna primer Bootstrap */
+}
+
+.weather-result .row p {
+    margin-bottom: 0.25rem;
+}
